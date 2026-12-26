@@ -13,4 +13,6 @@
 
 ## 라이선스
 
-이 프로그램은 MIT 라이선스로 배포되는 [Daylight Commander](https://github.com/jejezz/daylight-commander-avalonia) 를 바탕으로 만들었습니다. 자세한 내용은 [LICENSE](LICENSE) 를 보세요.
+This project is a fork of [Daylight Commander](https://github.com/jejezz/daylight-commander-avalonia), which is licensed under the MIT License. Modifications by sglee.
+
+Copyright © 2026 Jongyun Ahn, Copyright © 2026 sglee — [MIT License](https://github.com/sglee-dev/daylight-commander/blob/main/LICENSE)
